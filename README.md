@@ -38,8 +38,6 @@ Example:
 ## Documentation
 
 - `docs/jueju-form.md` — the jueju form and how the hash drives the poem
-- `docs/report.md` — full engineering log (sources, algorithm, validation,
-  limitations)
 
 ## Data & provenance
 

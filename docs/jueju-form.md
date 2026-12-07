@@ -49,5 +49,5 @@ Lines are retrieved from an index of 147,337 tone-valid Tang lines
 poetry, deterministically addressed by the hash. The same digest always
 yields the same poem.
 
-The full bit layout and generation algorithm are documented in
-[report.md](report.md).
+The full bit layout and generation algorithm are documented in the source
+(`src/gen.c`).
